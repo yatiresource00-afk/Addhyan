@@ -15,8 +15,9 @@ export function LoginAccessSection() {
           description="Choose the portal that matches your role. Students open courses and progress. Moderators and Directors manage the academy."
         />
         <div className="grid gap-6 md:grid-cols-2">
-          <article className="relative flex flex-col overflow-hidden rounded-xl border border-border p-6 sm:p-8">
+<article className="relative flex flex-col overflow-hidden rounded-xl border border-border p-6 text-white sm:p-8">
             <img
+<div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/45 to-black/30" />
               src="/brand/student-portal-bg.png"
               alt=""
               aria-hidden
@@ -26,8 +27,8 @@ export function LoginAccessSection() {
               <div className="bg-secondary text-primary mb-4 inline-flex size-11 items-center justify-center rounded-lg">
                 <GraduationCap className="size-5" aria-hidden />
               </div>
-              <h3 className="font-heading text-2xl font-semibold text-navy">Student login</h3>
-              <p className="text-muted-foreground mt-2 flex-1 text-sm leading-relaxed">
+              <h3 className="font-heading text-2xl font-semibold">Student login</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-white/90">
                 Sign in with password, email OTP or WhatsApp OTP to open your enrolled courses, video
                 modules and learning progress.
               </p>
