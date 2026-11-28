@@ -15,47 +15,63 @@ export function LoginAccessSection() {
           description="Choose the portal that matches your role. Students open courses and progress. Moderators and Directors manage the academy."
         />
         <div className="grid gap-6 md:grid-cols-2">
-          <article className="flex flex-col rounded-xl border border-border bg-canvas p-6 sm:p-8">
-            <div className="bg-secondary text-primary mb-4 inline-flex size-11 items-center justify-center rounded-lg">
-              <GraduationCap className="size-5" aria-hidden />
-            </div>
-            <h3 className="font-heading text-2xl font-semibold text-navy">Student login</h3>
-            <p className="text-muted-foreground mt-2 flex-1 text-sm leading-relaxed">
-              Sign in with password, email OTP or WhatsApp OTP to open your enrolled courses, video
-              modules and learning progress.
-            </p>
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <Link href="/login" className={cn(buttonVariants({ size: "lg" }), "h-11 px-5")}>
-                Student sign in
-              </Link>
-              <Link
-                href="/register"
-                className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 px-5")}
-              >
-                Create student account
-              </Link>
+          <article className="relative flex flex-col overflow-hidden rounded-xl border border-border bg-canvas p-6 sm:p-8">
+            <img
+              src="/brand/student-portal-bg.png"
+              alt=""
+              aria-hidden
+              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-15"
+            />
+            <div className="relative z-10 flex flex-1 flex-col">
+              <div className="bg-secondary text-primary mb-4 inline-flex size-11 items-center justify-center rounded-lg">
+                <GraduationCap className="size-5" aria-hidden />
+              </div>
+              <h3 className="font-heading text-2xl font-semibold text-navy">Student login</h3>
+              <p className="text-muted-foreground mt-2 flex-1 text-sm leading-relaxed">
+                Sign in with password, email OTP or WhatsApp OTP to open your enrolled courses, video
+                modules and learning progress.
+              </p>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                <Link href="/login" className={cn(buttonVariants({ size: "lg" }), "h-11 px-5")}>
+                  Student sign in
+                </Link>
+                <Link
+                  href="/register"
+                  className={cn(buttonVariants({ variant: "outline", size: "lg" }), "h-11 bg-white/80 px-5")}
+                >
+                  Create student account
+                </Link>
+              </div>
             </div>
           </article>
 
-          <article className="flex flex-col rounded-xl border border-border bg-navy p-6 text-white sm:p-8">
-            <div className="mb-4 inline-flex size-11 items-center justify-center rounded-lg bg-white/10 text-white">
-              <Shield className="size-5" aria-hidden />
-            </div>
-            <h3 className="font-heading text-2xl font-semibold">Administration login</h3>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-white/80">
-              For Moderators and Directors only. Manage users, enrolments, video lessons and site
-              settings. Password, email OTP or WhatsApp OTP.
-            </p>
-            <div className="mt-6">
-              <Link
-                href="/admin/login"
-                className={cn(
-                  buttonVariants({ variant: "secondary", size: "lg" }),
-                  "h-11 px-5"
-                )}
-              >
-                Admin sign in
-              </Link>
+          <article className="relative flex flex-col overflow-hidden rounded-xl border border-border bg-navy p-6 text-white sm:p-8">
+            <img
+              src="/brand/admin-portal-bg.png"
+              alt=""
+              aria-hidden
+              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20"
+            />
+            <div className="relative z-10 flex flex-1 flex-col">
+              <div className="mb-4 inline-flex size-11 items-center justify-center rounded-lg bg-white/10 text-white">
+                <Shield className="size-5" aria-hidden />
+              </div>
+              <h3 className="font-heading text-2xl font-semibold">Administration login</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-white/80">
+                For Moderators and Directors only. Manage users, enrolments, video lessons and site
+                settings. Password, email OTP or WhatsApp OTP.
+              </p>
+              <div className="mt-6">
+                <Link
+                  href="/admin/login"
+                  className={cn(
+                    buttonVariants({ variant: "secondary", size: "lg" }),
+                    "h-11 px-5"
+                  )}
+                >
+                  Admin sign in
+                </Link>
+              </div>
             </div>
           </article>
         </div>
