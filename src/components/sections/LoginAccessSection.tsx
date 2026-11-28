@@ -15,12 +15,12 @@ export function LoginAccessSection() {
           description="Choose the portal that matches your role. Students open courses and progress. Moderators and Directors manage the academy."
         />
         <div className="grid gap-6 md:grid-cols-2">
-          <article className="relative flex flex-col overflow-hidden rounded-xl border border-border bg-canvas p-6 sm:p-8">
+          <article className="relative flex flex-col overflow-hidden rounded-xl border border-border p-6 sm:p-8">
             <img
               src="/brand/student-portal-bg.png"
               alt=""
               aria-hidden
-              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-15"
+              className="pointer-events-none absolute inset-0 h-full w-full object-cover"
             />
             <div className="relative z-10 flex flex-1 flex-col">
               <div className="bg-secondary text-primary mb-4 inline-flex size-11 items-center justify-center rounded-lg">
@@ -45,12 +45,12 @@ export function LoginAccessSection() {
             </div>
           </article>
 
-          <article className="relative flex flex-col overflow-hidden rounded-xl border border-border bg-navy p-6 text-white sm:p-8">
+          <article className="relative flex flex-col overflow-hidden rounded-xl border border-border p-6 text-white sm:p-8">
             <img
               src="/brand/admin-portal-bg.png"
               alt=""
               aria-hidden
-              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-20"
+              className="pointer-events-none absolute inset-0 h-full w-full object-cover "
             />
             <div className="relative z-10 flex flex-1 flex-col">
               <div className="mb-4 inline-flex size-11 items-center justify-center rounded-lg bg-white/10 text-white">
