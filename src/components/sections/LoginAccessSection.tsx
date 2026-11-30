@@ -17,7 +17,7 @@ export function LoginAccessSection() {
         <div className="grid gap-6 md:grid-cols-2">
 <article className="relative flex flex-col overflow-hidden rounded-xl border border-border p-6 text-white sm:p-8">
             <img
-<div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-black/45 to-black/30" />
+<div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-r from-white/90 via-white/75 to-white/30" />
               src="/brand/student-portal-bg.png"
               alt=""
               aria-hidden
@@ -48,6 +48,7 @@ export function LoginAccessSection() {
 
           <article className="relative flex flex-col overflow-hidden rounded-xl border border-border p-6 text-white sm:p-8">
             <img
+<div aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#001850]/90 via-[#001850]/75 to-[#001850]/35" />
               src="/brand/admin-portal-bg.png"
               alt=""
               aria-hidden
