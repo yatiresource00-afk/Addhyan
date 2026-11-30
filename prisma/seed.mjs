@@ -193,9 +193,4 @@ main()
     process.exit(1);
   })
   .finally(async () => {
-    await prisma.$disconnect();
-  });
-const seedCourses = [
-  // ... other courses
-  {
-];
+    await prisma.$disconnect()
