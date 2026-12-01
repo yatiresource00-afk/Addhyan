@@ -48,7 +48,7 @@ export function PujaOfferPopup() {
           }}
         >
           <img
-            src="/brand/franchise.png"
+            src="/brand/franchise.jpg"
             alt=""
             aria-hidden
             className="w-full h-full object-cover"
